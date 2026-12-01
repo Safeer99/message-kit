@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "message-kit-workspace"
+    },
+    "packages/cli": {
+      "name": "message-kit",
+      "version": "0.0.0"
+    }
+  },
+  "packages": {
+    "message-kit": ["message-kit@workspace:packages/cli"]
+  }
+}

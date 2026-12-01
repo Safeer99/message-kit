@@ -1,0 +1,8 @@
+{
+    "name": "message-kit-workspace",
+    "private": true,
+    "type": "module",
+    "workspaces": [
+        "packages/*"
+    ]
+}
