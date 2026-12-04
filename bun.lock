@@ -5,6 +5,18 @@
     "": {
       "name": "message-kit-workspace",
     },
+    "apps/remote-mcp": {
+      "name": "message-kit-remote-mcp",
+      "version": "0.0.0",
+      "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.32.2",
+        "hono": "^4.13.23",
+        "message-kit-core": "workspace:*",
+      },
+      "devDependencies": {
+        "@types/node": "^26.6.11",
+      },
+    },
     "packages/cli": {
       "name": "message-kit",
       "version": "0.0.0",
@@ -154,6 +166,8 @@
     "message-kit-core": ["message-kit-core@workspace:packages/core"],
 
     "message-kit-mcp": ["message-kit-mcp@workspace:packages/local-mcp"],
+
+    "message-kit-remote-mcp": ["message-kit-remote-mcp@workspace:apps/remote-mcp"],
 
     "mime-db": ["mime-db@1.54.0", "", {}, "sha512-aU5EJuIN2WDemCcAp2vFBfp/m4EAhWJnUNSSw0ixs7/kXbd6Pg64EmwJkNdFhB8aWt1sH2CTXrLxo/iAGV3oPQ=="],
 
