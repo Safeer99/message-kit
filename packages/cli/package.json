@@ -5,7 +5,8 @@
     "type": "module",
     "dependencies": {
         "commander": "^15.1.0",
-        "message-kit-core": "workspace:*"
+        "message-kit-core": "workspace:*",
+        "zod": "^4.6.7"
     },
     "devDependencies": {
         "@types/node": "^26.6.11"
