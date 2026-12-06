@@ -13,13 +13,9 @@ const cliConfigSchema = z.object({
 
 function writeTelegramBotToken(token: string) {
   mkdirSync(dirname(configPath), { recursive: true });
-  writeFileSync(
-    configPath,
-    `${JSON.stringify({ telegramBotToken: token }, null, 2)}\n`,
-    {
-      mode: 0o600,
-    },
-  );
+  writeFileSync(configPath, `${JSON.stringify({ telegramBotToken: token }, null, 2)}\n`, {
+    mode: 0o600,
+  });
 }
 
 function getTelegramBotToken() {
@@ -27,9 +23,7 @@ function getTelegramBotToken() {
     throw new Error("Telegram bot token is required. Run `messagekit init`.");
   }
 
-  const config = cliConfigSchema.parse(
-    JSON.parse(readFileSync(configPath, "utf-8")),
-  );
+  const config = cliConfigSchema.parse(JSON.parse(readFileSync(configPath, "utf-8")));
   const token = config.telegramBotToken;
 
   if (!token) {
@@ -39,9 +33,7 @@ function getTelegramBotToken() {
   return token;
 }
 
-program
-  .name("message-kit")
-  .description("MessageKit CLI backend by message-kit-core");
+program.name("message-kit").description("MessageKit CLI backend by message-kit-core");
 
 program
   .command("init")
