@@ -10,6 +10,8 @@
         "@types/node": "^26.6.11"
     },
     "dependencies": {
+        "@clerk/backend": "^3.36.0",
+        "@clerk/mcp-tools": "^1.0.0",
         "@modelcontextprotocol/sdk": "^1.32.2",
         "hono": "^4.13.23",
         "message-kit-core": "workspace:*"
