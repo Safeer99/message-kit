@@ -1,11 +1,14 @@
 {
-  "name": "message-kit",
+  "name": "@safeer999/message-kit",
   "version": "0.0.0",
   "private": true,
   "type": "module",
+  "scripts": {
+    "build": "tsdown"
+  },
   "dependencies": {
     "commander": "^15.1.0",
-    "message-kit-core": "workspace:*",
+    "@safeer999/message-kit-core": "workspace:*",
     "zod": "^4.6.7"
   }
 }

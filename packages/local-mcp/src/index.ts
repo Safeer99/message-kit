@@ -1,6 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
-import { sendTelegramMessage, telegramMessageInputSchema } from "message-kit-core";
+import { sendTelegramMessage, telegramMessageInputSchema } from "@safeer999/message-kit-core";
 
 const server = new McpServer({
   name: "message-kit-local",

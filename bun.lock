@@ -19,32 +19,32 @@
         "@clerk/backend": "^3.36.0",
         "@clerk/mcp-tools": "^1.0.0",
         "@modelcontextprotocol/sdk": "^1.32.2",
+        "@safeer999/message-kit-core": "workspace:*",
         "hono": "^4.13.23",
-        "message-kit-core": "workspace:*",
       },
     },
     "packages/cli": {
-      "name": "message-kit",
+      "name": "@safeer999/message-kit",
       "version": "0.0.0",
       "dependencies": {
+        "@safeer999/message-kit-core": "workspace:*",
         "commander": "^15.1.0",
-        "message-kit-core": "workspace:*",
         "zod": "^4.6.7",
       },
     },
     "packages/core": {
-      "name": "message-kit-core",
+      "name": "@safeer999/message-kit-core",
       "version": "0.0.0",
       "dependencies": {
         "zod": "^4.6.7",
       },
     },
     "packages/local-mcp": {
-      "name": "message-kit-mcp",
+      "name": "@safeer999/message-kit-mcp",
       "version": "0.0.0",
       "dependencies": {
         "@modelcontextprotocol/sdk": "^1.32.2",
-        "message-kit-core": "workspace:*",
+        "@safeer999/message-kit-core": "workspace:*",
         "zod": "^4.6.7",
       },
     },
@@ -173,6 +173,12 @@
     "@rolldown/binding-win32-x64-msvc": ["@rolldown/binding-win32-x64-msvc@1.3.4", "", { "os": "win32", "cpu": "x64" }, "sha512-rIMjtESdXJCIoOiUTroQ1Y1rjVDZkuUVRUxs3APX2vNv175D7TDWvzdELiIhzGq9cUNUFat+co+PTmPHPqSREg=="],
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.1.1", "", {}, "sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA=="],
+
+    "@safeer999/message-kit": ["@safeer999/message-kit@workspace:packages/cli"],
+
+    "@safeer999/message-kit-core": ["@safeer999/message-kit-core@workspace:packages/core"],
+
+    "@safeer999/message-kit-mcp": ["@safeer999/message-kit-mcp@workspace:packages/local-mcp"],
 
     "@tanstack/query-core": ["@tanstack/query-core@5.108.5", "", {}, "sha512-jdRxvdXnM+BnmwRtKUjeSeML/Tqi/Nwe4tzMe9OtnQAZNGDe3fi2W2OeC3Tj1v77o5BtOEJQgjMKXVz+OOxKFQ=="],
 
@@ -357,12 +363,6 @@
     "media-typer": ["media-typer@1.1.1", "", {}, "sha512-yz3xRaG20c6/BOzvYoDaGtPmGscs7YivItZEEqe6GbwNfHuxu9YNmvnEkMzKldAGY4/80pRcQRZSEnhquk9XuQ=="],
 
     "merge-descriptors": ["merge-descriptors@2.0.0", "", {}, "sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g=="],
-
-    "message-kit": ["message-kit@workspace:packages/cli"],
-
-    "message-kit-core": ["message-kit-core@workspace:packages/core"],
-
-    "message-kit-mcp": ["message-kit-mcp@workspace:packages/local-mcp"],
 
     "message-kit-remote-mcp": ["message-kit-remote-mcp@workspace:apps/remote-mcp"],
 
