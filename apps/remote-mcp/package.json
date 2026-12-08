@@ -6,11 +6,14 @@
   "exports": {
     ".": "./src/index.ts"
   },
+  "scripts": {
+    "start": "bun run src/index.ts"
+  },
   "dependencies": {
     "@clerk/backend": "^3.36.0",
     "@clerk/mcp-tools": "^1.0.0",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "hono": "^4.13.23",
-    "@safeer99dev/message-kit-core": "workspace:*"
+    "@safeer99dev/message-kit-core": "0.0.1"
   }
 }
