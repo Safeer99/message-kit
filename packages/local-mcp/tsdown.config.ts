@@ -10,5 +10,5 @@ export default defineConfig({
   target: "node20",
   outDir: "dist",
   outExtensions: () => ({ js: ".js", dts: ".d.ts" }),
-  deps: { neverBundle: ["@safeer999/message-kit-core", "@modelcontextprotocol/sdk", "zod"] },
+  deps: { neverBundle: ["@safeer99dev/message-kit-core", "@modelcontextprotocol/sdk", "zod"] },
 });

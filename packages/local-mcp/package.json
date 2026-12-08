@@ -1,6 +1,6 @@
 {
-  "name": "@safeer999/message-kit-mcp",
-  "version": "0.0.0",
+  "name": "@safeer99dev/message-kit-mcp",
+  "version": "0.0.1",
   "bin": {
     "messagekit-mcp": "./dist/index.js"
   },
@@ -14,7 +14,7 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./src/index.js"
+      "import": "./dist/index.js"
     }
   },
   "publishConfig": {
@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@safeer999/message-kit-core": "workspace:*",
+    "@safeer99dev/message-kit-core": "workspace:*",
     "zod": "^4.6.7"
   }
 }

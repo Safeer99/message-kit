@@ -19,32 +19,38 @@
         "@clerk/backend": "^3.36.0",
         "@clerk/mcp-tools": "^1.0.0",
         "@modelcontextprotocol/sdk": "^1.32.2",
-        "@safeer999/message-kit-core": "workspace:*",
+        "@safeer99dev/message-kit-core": "workspace:*",
         "hono": "^4.13.23",
       },
     },
     "packages/cli": {
-      "name": "@safeer999/message-kit",
+      "name": "@safeer99dev/message-kit",
       "version": "0.0.0",
+      "bin": {
+        "messagekit": "./dist/index.js",
+      },
       "dependencies": {
-        "@safeer999/message-kit-core": "workspace:*",
+        "@safeer99dev/message-kit-core": "workspace:*",
         "commander": "^15.1.0",
         "zod": "^4.6.7",
       },
     },
     "packages/core": {
-      "name": "@safeer999/message-kit-core",
+      "name": "@safeer99dev/message-kit-core",
       "version": "0.0.0",
       "dependencies": {
         "zod": "^4.6.7",
       },
     },
     "packages/local-mcp": {
-      "name": "@safeer999/message-kit-mcp",
+      "name": "@safeer99dev/message-kit-mcp",
       "version": "0.0.0",
+      "bin": {
+        "messagekit-mcp": "./dist/index.js",
+      },
       "dependencies": {
         "@modelcontextprotocol/sdk": "^1.32.2",
-        "@safeer999/message-kit-core": "workspace:*",
+        "@safeer99dev/message-kit-core": "workspace:*",
         "zod": "^4.6.7",
       },
     },
@@ -174,11 +180,11 @@
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.1.1", "", {}, "sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA=="],
 
-    "@safeer999/message-kit": ["@safeer999/message-kit@workspace:packages/cli"],
+    "@safeer99dev/message-kit": ["@safeer99dev/message-kit@workspace:packages/cli"],
 
-    "@safeer999/message-kit-core": ["@safeer999/message-kit-core@workspace:packages/core"],
+    "@safeer99dev/message-kit-core": ["@safeer99dev/message-kit-core@workspace:packages/core"],
 
-    "@safeer999/message-kit-mcp": ["@safeer999/message-kit-mcp@workspace:packages/local-mcp"],
+    "@safeer99dev/message-kit-mcp": ["@safeer99dev/message-kit-mcp@workspace:packages/local-mcp"],
 
     "@tanstack/query-core": ["@tanstack/query-core@5.108.5", "", {}, "sha512-jdRxvdXnM+BnmwRtKUjeSeML/Tqi/Nwe4tzMe9OtnQAZNGDe3fi2W2OeC3Tj1v77o5BtOEJQgjMKXVz+OOxKFQ=="],
 

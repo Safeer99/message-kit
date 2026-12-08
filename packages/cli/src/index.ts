@@ -4,7 +4,7 @@ import { Command } from "commander";
 import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { sendTelegramMessage } from "@safeer999/message-kit-core";
+import { sendTelegramMessage } from "@safeer99dev/message-kit-core";
 
 const program = new Command();
 const configPath = join(homedir(), ".config", ".message-kit", "config.json");
